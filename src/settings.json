@@ -1,0 +1,17 @@
+{
+    "model":{
+        "input_dim": 16,
+        "hidden_dim": 64,
+        "output_dim": 3,
+        "gnn_layers": 3,
+        "conv_type": "gatv2",
+        "heads": 4,
+        "k": 6,
+        "edge_attr_dim": 8,
+        "use_edge_attr": true,
+        "dropout": 0.0,
+        "activation": "swish",
+        "pool": "mean",
+        "lr": 1e-3
+    }
+}
